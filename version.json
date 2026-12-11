@@ -1,7 +1,7 @@
 {
   "version": "1.0.1.0",
   "downloadUrl": "https://raw.githubusercontent.com/pravinkumarvb/restopos-updates/main/RestoPOS_1.0.1.0.zip",
-  "sha256": "E45178AF6F12BAFB98703A1F091F92DACE3CF6BBB1AC8F486639423ADD72987B",
+  "sha256": "9DB5C140963F1A1A4D512CE05B9246810B3EB9C3189178EADA8FD76EEEC799AE",
   "mandatory": false,
-  "releaseNotes": "- Verified one-click auto-updater\n- Performance improvements"
+  "releaseNotes": "- Icon Added\n- Performance improvements"
 }
